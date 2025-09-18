@@ -1,0 +1,38 @@
+/* Reset some defaults for consistency */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Full screen app container */
+.app {
+  min-height: 100vh;                /* Always full screen height */
+  width: 100%;                      /* Occupy full width */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: linear-gradient(135deg, #f3f4f6, #e5e7eb); /* soft gradient */
+  padding: 2rem;
+}
+
+/* Page title */
+.app h1 {
+  font-size: 2.5rem;
+  color: #222;
+  margin-bottom: 2rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+/* Responsive grid layout for recipe cards */
+.recipes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  width: 100%;
+  max-width: 1400px;   /* keeps content centered on large screens */
+  padding: 1rem;
+}
