@@ -1,5 +1,5 @@
 .recipe-card {
-  background: #fff;
+  background: #140101;
   border-radius: 10px;
   box-shadow: 0 4px 10px rgba(0,0,0,0.1);
   overflow: hidden;
@@ -28,7 +28,7 @@
 }
 
 .description {
-  color: #555;
+  color: #b5a9a9;
   font-size: 0.95rem;
   margin-bottom: 0.75rem;
 }
@@ -44,7 +44,7 @@
 
 .tag {
   display: inline-block;
-  background: #eee;
+  background: #31b1cb;
   color: #333;
   padding: 4px 8px;
   margin: 2px;

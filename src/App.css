@@ -13,14 +13,14 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  background: linear-gradient(135deg, #f3f4f6, #e5e7eb); /* soft gradient */
+  background: linear-gradient(135deg, #bc630f, #0d0114); /* soft gradient */
   padding: 2rem;
 }
 
 /* Page title */
 .app h1 {
   font-size: 2.5rem;
-  color: #222;
+  color: #110e0e;
   margin-bottom: 2rem;
   font-weight: 600;
   letter-spacing: 1px;
